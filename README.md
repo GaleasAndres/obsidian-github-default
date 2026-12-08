@@ -1,6 +1,6 @@
 # GitHub Default for Obsidian
 
-An Obsidian **Dark & Light** theme built from scratch to match **GitHub Dark Default** and **GitHub Light Default** from VS Code and Antigravity IDE.
+An Obsidian **Dark & Light** theme built from scratch to match **GitHub Dark Default** and **GitHub Light Default** from VS Code.
 
 ![GitHub Default for Obsidian banner (Light & Dark)](./images/banner.jpg)
 
