@@ -1,17 +1,30 @@
 # GitHub Default for Obsidian
 
-An Obsidian dark and light theme built from scratch to match **GitHub Dark Default** and **GitHub Light Default** from VS Code and Antigravity IDE.
+An Obsidian **Dark & Light** theme built from scratch to match **GitHub Dark Default** and **GitHub Light Default** from VS Code and Antigravity IDE.
 
-![GitHub Dark Default for Obsidian preview](./images/preview.jpg)
+![GitHub Default for Obsidian banner (Light & Dark)](./images/banner.jpg)
+
+## Supports Both Dark & Light Modes
+
+One theme supports both color schemes out of the box—switch anytime under **Settings → Appearance → Base color scheme** (**Dark**, **Light**, or **Adapt to system**).
 
 ## Highlights
 
-- **Dark & Light modes included**: Automatically adapts when you switch **Settings → Appearance → Base color scheme** between **Dark**, **Light**, or **Adapt to system**.
 - **Exact GitHub Default surfaces**:
-  - **Dark**: `#0d1117` editor/ribbon/status bar canvas, `#010409` sidebars and tab strip, `#161b22` popovers/code blocks, `#30363d` borders, `#f78166` coral active tab top border, `#2f81f7` links, and `#238636` primary buttons.
-  - **Light**: `#ffffff` editor/ribbon/status bar canvas, `#f6f8fa` sidebars/tab strip/code blocks, `#d0d7de` borders, `#fd8c73` coral active tab top border, `#0969da` links, and `#1f883d` primary buttons.
+  - **Dark (`GitHub Dark Default`)**: `#0d1117` editor/ribbon/status bar canvas, `#010409` sidebars and tab strip, `#161b22` popovers/code blocks, `#30363d` borders, `#f78166` coral active tab top border, `#2f81f7` links, and `#238636` primary buttons.
+  - **Light (`GitHub Light Default`)**: `#ffffff` editor/ribbon/status bar canvas, `#f6f8fa` sidebars/tab strip/code blocks, `#d0d7de` borders, `#fd8c73` coral active tab top border, `#0969da` links, and `#1f883d` primary buttons.
 - **Readable Markdown & CodeMirror syntax**: Matches `dark-default.json` and `light-default.json` token colors across headings, lists, blockquotes, tables, callouts, and code blocks.
 - **Clean CSS architecture**: Uses Obsidian's `.theme-dark` and `.theme-light` CSS variables with low-specificity selectors and zero remote network calls.
+
+## Screenshots
+
+### Dark Mode (GitHub Dark Default)
+
+![GitHub Default Dark Mode](./images/dark-mode.jpg)
+
+### Light Mode (GitHub Light Default)
+
+![GitHub Default Light Mode](./images/light-mode.jpg)
 
 ## Installation
 
