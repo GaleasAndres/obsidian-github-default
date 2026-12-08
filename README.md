@@ -2,6 +2,8 @@
 
 An Obsidian dark theme built from scratch to match the **GitHub Dark Default** color palette and syntax highlighting used in VS Code and Antigravity IDE.
 
+![GitHub Dark Default for Obsidian preview](./images/preview.jpg)
+
 ## Highlights
 
 - **Exact GitHub Dark Default surfaces**: `#0d1117` editor/ribbon/status bar canvas, `#010409` sidebars and tab strip, `#161b22` popovers/modals/code blocks, and `#30363d` hairline borders.
