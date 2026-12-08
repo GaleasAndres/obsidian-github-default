@@ -20,11 +20,11 @@ One theme supports both color schemes out of the box—switch anytime under **Se
 
 ### Dark Mode (GitHub Dark Default)
 
-![GitHub Default Dark Mode](./images/dark-mode.jpg)
+![GitHub Default Dark Mode](./images/dark-mode-preview.jpg)
 
 ### Light Mode (GitHub Light Default)
 
-![GitHub Default Light Mode](./images/light-mode.jpg)
+![GitHub Default Light Mode](./images/light-mode-preview.jpg)
 
 ## Installation
 
